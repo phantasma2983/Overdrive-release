@@ -1,0 +1,97 @@
+Fri Dec  4 16:38:38 EET 2026
+4
+0
+Root#0
+mWindowContainers#0
+DisplayArea.Root#0
+Leaf:0:1#0
+WallpaperWindowToken{ae3cbc8 token=android.os.Binder@544bdba}#0
+6466ebf com.android.systemui.ImageWallpaper#0
+com.android.systemui.ImageWallpaper#0
+Leaf:2:2#0
+DefaultTaskDisplayArea#0
+Task=1#0
+Task=2#0
+ActivityRecord{d564b65 u0 com.android.launcher3/.home.MainActivity t2}#0
+fee7ad3 com.android.launcher3/com.android.launcher3.home.MainActivity#0
+homeAnimationLayer#0
+animationLayer#0
+Task=3743#0
+Secondary Divider Dim#0
+Task=3742#0
+Primary Divider Dim#0
+splitScreenDividerAnchor#0
+Task=3769#0
+ActivityRecord{653bbd7 u0 com.neusoft.na.navigation/com.neusoft.na.mots.MainActivity t3769}#0
+581079a com.neusoft.na.navigation/com.neusoft.na.mots.MainActivity#0
+Task=3768#0
+ActivityRecord{45c9347 u0 com.overdrive.app/.ui.MainActivity t3768}#0
+2f4efce com.overdrive.app/com.overdrive.app.ui.MainActivity#0
+com.overdrive.app/com.overdrive.app.ui.MainActivity#0
+ImeContainer#0
+WindowToken{c55fb0a android.os.Binder@e0fdf75}#0
+Surface(name=4bb0b36 InputMethod)/@0x8a4a4c2 - animation-leash#1
+4bb0b36 InputMethod#0
+boostedAnimationLayer#0
+Leaf:3:14#0
+WindowToken{f10c095 android.os.BinderProxy@89684c}#0
+40abd38 Card Container#0
+WindowToken{b8f08d6 android.os.BinderProxy@fa894f1}#0
+c1c2757 RestartSplitScreenView#0
+WindowToken{e88ba11 android.os.BinderProxy@f7faa38}#0
+aa0a177 IndexWindow#0
+IndexWindow#0
+WindowToken{2636ddf android.os.BinderProxy@bb4b47e}#0
+949ea2c com.byd.bluetoothcall#0
+WindowToken{3dc3112 android.os.BinderProxy@564889d}#0
+1a090e3 com.byd.bluetoothcall#0
+WindowToken{986fb52 android.os.BinderProxy@1af13dd}#0
+2782e23 RollBenchMode#0
+WindowToken{39cf2d8 android.os.BinderProxy@a67bdbb}#0
+6e16631 TransportMode#0
+WindowToken{d49c7f5 android.os.BinderProxy@b2e712c}#0
+fd4f98a com.overdrive.app#0
+#0
+Leaf:17:34#0
+WindowToken{b878d67 android.os.BinderProxy@2d96881}#0
+Surface(name=a76c714 StatusBar)/@0xd00714b - animation-leash#0
+a76c714 StatusBar#0
+StatusBar#0
+WindowToken{7da8e52 android.os.BinderProxy@b9912dd}#0
+4d7c523 Card Animation Layout#0
+WindowToken{2eb8be2 android.os.BinderProxy@99db5c4}#0
+Surface(name=5b59b73 NavigationBar)/@0x6b74728 - animation-leash#0
+5b59b73 NavigationBar#0
+NavigationBar#0
+WindowToken{198ef0c android.os.BinderProxy@8e9fa3f}#0
+8fb5a6a EdgeBackGestureHandler0#0
+WindowToken{6d13a86 android.os.BinderProxy@c92bf61}#0
+1adb374 com.byd.bluetoothcall#0
+WindowToken{ba2d3ac android.os.Binder@b500d5f}#0
+WindowToken{b6bba1f android.os.Binder@43989be}#0
+mOverlayContainers#0
+Root#1
+mWindowContainers#1
+DisplayArea.Root#1
+Leaf:0:1#1
+Leaf:2:2#1
+DefaultTaskDisplayArea#1
+homeAnimationLayer#1
+splitScreenDividerAnchor#1
+animationLayer#1
+boostedAnimationLayer#1
+Leaf:3:14#1
+WindowToken{b153e03 android.os.BinderProxy@b8ee8bd}#0
+a428180 com.neusoft.na.navigation#0
+#1
+ImeContainer#1
+Leaf:17:34#1
+WindowToken{22b66f1 android.os.Binder@3dab875}#0
+WindowToken{6a01335 android.os.Binder@28de16c}#0
+mOverlayContainers#1
+12-04 16:36:06.069  1475  1729 W QnxMessageCenter: QnxMessageFdbusServer:sendFDbusMessageToQnx broadcast : msg_code:3 result:true obj : nCurrNaviType: VEHNAVITYPE_FULL
+12-04 16:36:06.070  1475  1729 W QnxMessageCenter: navigation_pop_info: OPEN_NAVI_FULL
+12-04 16:37:09.480  1475  1729 W QnxMessageCenter: QnxMessageFdbusServer:sendFDbusMessageToQnx broadcast : msg_code:3 result:true obj : nCurrNaviType: VEHNAVITYPE_CLOSED
+12-04 16:37:09.495  1475  1729 W QnxMessageCenter: navigation_pop_info: CLOSE_NAVI
+12-04 16:37:10.726  1475  1729 W QnxMessageCenter: QnxMessageFdbusServer:sendFDbusMessageToQnx broadcast : msg_code:3 result:true obj : nCurrNaviType: VEHNAVITYPE_FULL
+12-04 16:37:10.728  1475  1729 W QnxMessageCenter: navigation_pop_info: OPEN_NAVI_FULL

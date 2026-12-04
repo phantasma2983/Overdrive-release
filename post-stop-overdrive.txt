@@ -1,0 +1,8 @@
+/data/local/tmp/dilink5instrumentfull.log:[2026-12-04 16:36:00.658] [INFO] [DiLink5InstrumentFull] Sealion 7 instrument mode at start generation=15356468 raw=4 exit=0 timeout=false
+/data/local/tmp/dilink5instrumentfull.log:[2026-12-04 16:37:09.140] [INFO] [DiLink5InstrumentFull] Instrument Full close generation=15356468 previousBoot=false mode=4 result=sent sent=0/0
+/data/local/tmp/dilink5instrumentfull.log:[2026-12-04 16:37:10.682] [INFO] [DiLink5InstrumentFull] Instrument Full saved Full lower generation=15356468 write=true readback=1
+/data/local/tmp/dilink5instrumentfull.log:[2026-12-04 16:37:10.888] [INFO] [DiLink5InstrumentFull] Instrument Full saved Full recovery generation=15356468 before=1 write=true readback=4
+/data/local/tmp/customlayouts.log:[2026-12-04 16:36:00.228] [INFO] [CustomLayouts] session 15356200: acquiring the cluster (aaos_hdmi)
+/data/local/tmp/customlayouts.log:[2026-12-04 16:36:00.578] [INFO] [CustomLayouts] car day/night: status=- ui_night_mode=- beams=- lux=-
+/data/local/tmp/customlayouts.log:[2026-12-04 16:36:06.277] [INFO] [CustomLayouts] ACTIVE on display 3 (band 1920x480)
+/data/local/tmp/customlayouts.log:[2026-12-04 16:37:08.323] [INFO] [CustomLayouts] session 15356200: release (disabled)
